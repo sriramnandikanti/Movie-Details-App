@@ -5,8 +5,8 @@
     <application
         android:allowBackup="true"
         android:label="MovieMate"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:icon="@drawable/baseline_local_movies_24"
+        android:roundIcon="@drawable/baseline_local_movies_24"
         android:supportsRtl="true"
         android:theme="@style/Theme.MovieMate">
         <activity
